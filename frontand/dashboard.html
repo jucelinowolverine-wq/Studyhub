@@ -1,0 +1,306 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudyHub | Dashboard</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- MENU LATERAL -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="logo">
+            🎓 Study<span>Hub</span>
+        </div>
+
+        <nav>
+
+            <a href="dashboard.html" class="menu-item active">
+                🏠 <span>Início</span>
+            </a>
+
+            <a href="#materias" class="menu-item">
+                📚 <span>Minhas matérias</span>
+            </a>
+
+            <a href="#atividades" class="menu-item">
+                📝 <span>Atividades</span>
+            </a>
+
+            <a href="#desempenho" class="menu-item">
+                📊 <span>Desempenho</span>
+            </a>
+
+            <a href="#perfil" class="menu-item">
+                👤 <span>Meu perfil</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <a href="telainicial.html" class="logout">
+                ↩ Sair da conta
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <button class="menu-toggle" id="menuToggle">☰</button>
+
+            <div>
+                <h2>Meu Dashboard</h2>
+                <p>Bem-vindo ao seu espaço de aprendizagem!</p>
+            </div>
+
+            <button class="notification" id="notification">
+                🔔
+            </button>
+
+        </header>
+
+
+        <!-- BOAS-VINDAS -->
+
+        <section class="welcome">
+
+            <div>
+                <h1>Olá, estudante! 👋</h1>
+
+                <p>
+                    Continue aprendendo e conquiste seus objetivos.
+                </p>
+
+                <button id="continueButton">
+                    Continuar estudando →
+                </button>
+            </div>
+
+            <div class="welcome-icon">
+                🎓
+            </div>
+
+        </section>
+
+
+        <!-- CARDS DE RESUMO -->
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <div class="stat-icon">📚</div>
+                <p>Matérias estudadas</p>
+                <h2>06</h2>
+                <span>Continue avançando!</span>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">⏰</div>
+                <p>Horas de estudo</p>
+                <h2>24h</h2>
+                <span>Tempo dedicado</span>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">✅</div>
+                <p>Atividades concluídas</p>
+                <h2 id="completedCount">12</h2>
+                <span>Bom trabalho!</span>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">⭐</div>
+                <p>Desempenho</p>
+                <h2>85%</h2>
+                <span>Seu progresso semanal</span>
+            </div>
+
+        </section>
+
+
+        <!-- GRÁFICOS -->
+
+        <section class="charts-section" id="desempenho">
+
+            <div class="panel performance">
+
+                <div class="panel-header">
+                    <h3>Desempenho semanal</h3>
+                    <span>Últimos 7 dias</span>
+                </div>
+
+                <div class="chart-container">
+                    <canvas id="graficoDesempenho"></canvas>
+                </div>
+
+            </div>
+
+
+            <div class="panel progress-panel">
+
+                <div class="panel-header">
+                    <h3>Meta de estudos</h3>
+                </div>
+
+                <div class="progress-circle">
+                    <div>
+                        <strong>75%</strong>
+                        <span>Concluído</span>
+                    </div>
+                </div>
+
+                <p class="progress-text">
+                    Você está indo muito bem!
+                </p>
+
+                <div class="progress-bar">
+                    <div></div>
+                </div>
+
+                <span class="progress-description">
+                    15 de 20 horas estudadas
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- MATÉRIAS -->
+
+        <section class="panel subjects" id="materias">
+
+            <div class="panel-header">
+                <h3>Minhas matérias</h3>
+                <a href="#atividades">Ver atividades</a>
+            </div>
+
+            <div class="subject-list">
+
+                <div class="subject-item">
+                    <div class="subject-icon">📐</div>
+                    <div class="subject-info">
+                        <h4>Matemática</h4>
+                        <p>8 atividades disponíveis</p>
+                    </div>
+                    <span class="subject-tag">75%</span>
+                </div>
+
+                <div class="subject-item">
+                    <div class="subject-icon">📖</div>
+                    <div class="subject-info">
+                        <h4>Português</h4>
+                        <p>5 atividades disponíveis</p>
+                    </div>
+                    <span class="subject-tag">90%</span>
+                </div>
+
+                <div class="subject-item">
+                    <div class="subject-icon">🔬</div>
+                    <div class="subject-info">
+                        <h4>Ciências</h4>
+                        <p>6 atividades disponíveis</p>
+                    </div>
+                    <span class="subject-tag">60%</span>
+                </div>
+
+                <div class="subject-item">
+                    <div class="subject-icon">🌎</div>
+                    <div class="subject-info">
+                        <h4>Geografia</h4>
+                        <p>4 atividades disponíveis</p>
+                    </div>
+                    <span class="subject-tag">85%</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ATIVIDADES -->
+
+        <section class="panel activities" id="atividades">
+
+            <div class="panel-header">
+                <h3>Atividades de hoje</h3>
+                <span id="activityCount">3 pendentes</span>
+            </div>
+
+            <div class="activity-list">
+
+                <div class="activity-item">
+                    <div class="activity-details">
+                        <h4>Exercícios de Matemática</h4>
+                        <p>Resolver questões de equações</p>
+                    </div>
+
+                    <button class="complete-btn">
+                        Concluir
+                    </button>
+                </div>
+
+                <div class="activity-item">
+                    <div class="activity-details">
+                        <h4>Leitura de Português</h4>
+                        <p>Interpretação de texto</p>
+                    </div>
+
+                    <button class="complete-btn">
+                        Concluir
+                    </button>
+                </div>
+
+                <div class="activity-item">
+                    <div class="activity-details">
+                        <h4>Estudo de Ciências</h4>
+                        <p>Revisar sistema solar</p>
+                    </div>
+
+                    <button class="complete-btn">
+                        Concluir
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <footer>
+            © 2026 StudyHub - Sua plataforma de estudos.
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#100d28">
+
+    <title>StudyHub | Entrar</title>
+
+    <link rel="stylesheet" href="css/telainicial.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<main class="login-page">
+
+    <div class="decor decor-top"></div>
+    <div class="decor decor-bottom"></div>
+
+    <!-- LADO ESQUERDO -->
+
+    <section class="brand-panel">
+
+        <div class="brand">
+            <div class="cap-icon">🎓</div>
+
+            <h1>Study<span>Hub</span></h1>
+        </div>
+
+        <p class="tagline">
+            Estude hoje, conquiste<br>
+            seus objetivos <strong>amanhã!</strong>
+        </p>
+
+        <div class="study-art">
+
+            <div class="floating-card chart-card">
+                ↗
+                <br>
+                <span>▮ ▮ ▮</span>
+            </div>
+
+            <div class="pencil-cup">
+                <span class="pencil pencil-one"></span>
+                <span class="pencil pencil-two"></span>
+            </div>
+
+            <div class="floating-card check-card">
+                ✓
+            </div>
+
+            <div class="book book-back"></div>
+            <div class="book book-front"></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- LADO DIREITO: LOGIN -->
+
+    <section class="form-panel">
+
+        <div class="form-inner">
+
+            <header class="form-heading">
+
+                <h2>Bem-vindo de volta! 👋</h2>
+
+                <p>Faça login para continuar aprendendo</p>
+
+            </header>
+
+
+            <form id="loginForm">
+
+                <!-- EMAIL -->
+
+                <label class="input-wrap">
+
+                    <span class="field-icon">♙</span>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Seu e-mail"
+                        autocomplete="email"
+                        required
+                    >
+
+                </label>
+
+
+                <!-- SENHA -->
+
+                <label class="input-wrap">
+
+                    <span class="field-icon">♙</span>
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Sua senha"
+                        autocomplete="current-password"
+                        minlength="6"
+                        required
+                    >
+
+                    <button
+                        class="toggle-password"
+                        type="button"
+                        id="togglePassword"
+                        aria-label="Mostrar senha"
+                    >
+                        ◉
+                    </button>
+
+                </label>
+
+
+                <!-- OPÇÕES -->
+
+                <div class="form-options">
+
+                    <label class="remember">
+
+                        <input type="checkbox" id="remember" checked>
+
+                        <span class="custom-check">✓</span>
+
+                        <span>Lembrar de mim</span>
+
+                    </label>
+
+                    <a href="#" id="forgotLink">
+                        Esqueceu a senha?
+                    </a>
+
+                </div>
+
+
+                <!-- BOTÃO ENTRAR -->
+
+                <button class="submit-btn" type="submit">
+
+                    Entrar <span>→</span>
+
+                </button>
+
+                <p class="form-message" id="formMessage"></p>
+
+            </form>
+
+
+            <!-- SEPARADOR -->
+
+            <div class="separator">
+
+                <span></span>
+
+                <b>ou</b>
+
+                <span></span>
+
+            </div>
+
+
+            <!-- GOOGLE -->
+
+            <button class="google-btn" type="button" id="googleButton">
+
+                <span class="google-g">G</span>
+
+                Entrar com Google
+
+            </button>
+
+
+            <!-- CADASTRO -->
+
+            <p class="signup-text">
+
+                Ainda não tem uma conta?
+
+                <a href="#" id="signupLink">
+                    Criar conta
+                </a>
+
+            </p>
+
+        </div>
+
+    </section>
+
+</main>
+
+<script src="js/telainicial.js"></script>
+
+</body>
+</html>
