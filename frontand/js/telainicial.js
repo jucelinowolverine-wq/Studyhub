@@ -2,13 +2,9 @@
 document.addEventListener("DOMContentLoaded", () => {
 
     const password = document.getElementById("password");
-
     const togglePassword = document.getElementById("togglePassword");
-
     const loginForm = document.getElementById("loginForm");
-
     const message = document.getElementById("formMessage");
-
 
     // MOSTRAR E OCULTAR SENHA
 
@@ -27,7 +23,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
     });
 
-
     // BOTÃO ENTRAR
 
     loginForm.addEventListener("submit", (event) => {
@@ -35,22 +30,25 @@ document.addEventListener("DOMContentLoaded", () => {
         event.preventDefault();
 
         const email = document.getElementById("email").value.trim();
-
         const pass = password.value;
 
         if (!email || !pass) {
-
             message.textContent = "Preencha seu e-mail e sua senha.";
-
             return;
-
         }
 
-        message.textContent =
-            "Formulário preenchido! Conecte um sistema de autenticação para entrar.";
+        if (pass.length < 6) {
+            message.textContent = "A senha deve ter pelo menos 6 caracteres.";
+            return;
+        }
+
+        message.textContent = "Acessando seu Dashboard...";
+
+        setTimeout(() => {
+            window.location.href = "dashboard.html";
+        }, 1000);
 
     });
-
 
     // ESQUECEU A SENHA
 
@@ -59,10 +57,9 @@ document.addEventListener("DOMContentLoaded", () => {
         event.preventDefault();
 
         message.textContent =
-            "A recuperação de senha precisa ser configurada no sistema de autenticação.";
+            "A recuperação de senha precisa ser configurada.";
 
     });
-
 
     // CRIAR CONTA
 
@@ -71,17 +68,16 @@ document.addEventListener("DOMContentLoaded", () => {
         event.preventDefault();
 
         message.textContent =
-            "A página de cadastro será adicionada quando você criar essa tela.";
+            "A página de cadastro será adicionada em breve.";
 
     });
-
 
     // ENTRAR COM GOOGLE
 
     document.getElementById("googleButton").addEventListener("click", () => {
 
         message.textContent =
-            "O acesso com Google precisa ser configurado no Firebase ou em outro serviço de autenticação.";
+            "Configure o Firebase para ativar o acesso com Google.";
 
     });
 
